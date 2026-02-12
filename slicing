@@ -1,0 +1,5 @@
+#string slicing
+string=input("Enter a string:")
+print("First character:",string[:3])
+print("Last character:",string[-3:])
+print("Length of string:",len(string))
